@@ -15,9 +15,9 @@
       --primary: #0f4c81;
       --primary-soft: #eaf2fa;
       --border: #d8e1ed;
-      --warn-bg: #fff8e8;
-      --warn-border: #ebd18a;
-      --warn-text: #684b00;
+      --note-bg: #f2f7fc;
+      --note-border: #b8d0e8;
+      --note-text: #1d3c5e;
     }
 
     * {
@@ -185,14 +185,14 @@
     }
 
     .callout {
-      background: var(--warn-bg);
-      border: 1px solid var(--warn-border);
-      border-left: 4px solid #c99700;
+      background: var(--note-bg);
+      border: 1px solid var(--note-border);
+      border-left: 4px solid var(--primary);
       border-radius: 8px;
       padding: 12px 15px;
       margin: 14px 0 18px;
-      color: var(--warn-text);
-      font-size: 0.95rem;
+      color: var(--note-text);
+      font-size: 0.94rem;
     }
 
     nav.toc {
@@ -262,19 +262,23 @@
           </div>
           <div>
             <dt>Effective Date</dt>
-            <dd>December 25, 2026</dd>
+            <dd>December 26, 2026</dd>
           </div>
           <div>
             <dt>Last Updated</dt>
-            <dd>December 25, 2026</dd>
+            <dd>December 26, 2026</dd>
           </div>
           <div>
-            <dt>Intended Policy Repository</dt>
-            <dd><code>https://github.com/naavyatechnologies-maker/-sagar-tile-blast-privacy</code></dd>
+            <dt>Contact Email</dt>
+            <dd><a href="mailto:naavyatechnologies@gmail.com">naavyatechnologies@gmail.com</a></dd>
           </div>
           <div>
             <dt>Advertising Status</dt>
-            <dd>Disabled / Not required for this release</dd>
+            <dd>No advertisements in Version 1.0</dd>
+          </div>
+          <div style="grid-column: 1 / -1;">
+            <dt>Privacy Policy URL</dt>
+            <dd><a href="https://naavyatechnologies-maker.github.io/-sagar-tile-blast-privacy/privacy-policy.html">https://naavyatechnologies-maker.github.io/-sagar-tile-blast-privacy/privacy-policy.html</a></dd>
           </div>
         </dl>
       </header>
@@ -282,19 +286,22 @@
       <p>
         This Privacy Policy explains how <strong>SAGAR TILE BLAST</strong> (developed by
         <strong>Naavya Technologies</strong>, Android package ID
-        <code>com.naavyatechnologies.sagartileblast</code>) handles information when you install or use
-        version <strong>1.0</strong> of the application.
+        <code>com.naavyatechnologies.sagartileblast</code>) handles information when you install or play
+        Version <strong>1.0</strong> of the application.
       </p>
       <p>
         SAGAR TILE BLAST is an offline-capable, single-player tile-matching puzzle game featuring 1,000 levels,
-        daily puzzles, daily rewards, tile collections, boosters, customizable styles/themes, and audio/graphics
-        settings. It does not require user accounts or sign-in, and <strong>Naavya Technologies does not operate
-        a backend server that collects or stores your personal data or gameplay progress.</strong>
+        daily puzzles, daily rewards, tile collections, boosters, customizable tile styles and background themes,
+        and audio/vibration/graphics settings. Version 1.0 contains <strong>no advertisements</strong>, offers
+        <strong>no user login, account creation, cloud save, analytics, or in-app purchases</strong>, and
+        <strong>Naavya Technologies does not operate a backend server that collects or stores your personal data
+        or gameplay progress.</strong>
       </p>
 
       <div class="callout">
-        The public support contact for Naavya Technologies is listed in Section 9.
-        Please also review Section 4 for an important technical note regarding bundled plugin dependencies.
+        <strong>Pre-Release Checks (NEEDS VERIFICATION):</strong> The live HTTPS availability of the Privacy
+        Policy URL, the final Google Play Console Target Audience and Content Rating declarations, and the
+        merged permission list of the compiled Release APK/AAB must be verified before publishing to Google Play.
       </div>
 
       <nav class="toc" aria-label="Table of contents">
@@ -315,42 +322,46 @@
       <section id="information-we-collect">
         <h2>1. Information We Collect</h2>
         <p>
-          We clearly distinguish between (a) data that stays strictly on your device and (b) limited technical
-          request data that may be transmitted to external services when your device is online.
+          We distinguish clearly between (a) gameplay data stored solely on your device and (b) limited standard
+          network request metadata sent when your device loads display fonts online.
         </p>
 
         <h3>A. Data Stored Locally on Your Device Only</h3>
         <p>
-          SAGAR TILE BLAST stores your gameplay progress and preferences exclusively in your device's local
-          storage (<code>localStorage</code>). Naavya Technologies does <strong>not</strong> receive, upload,
-          or view this data:
+          SAGAR TILE BLAST stores your gameplay progress and preferences exclusively in your device's private
+          local storage (<code>localStorage</code>). Naavya Technologies does <strong>not</strong> receive, upload,
+          transmit, or view this data:
         </p>
         <ul>
           <li>Current level, highest unlocked level, completed levels, and star ratings (1–3 stars per level).</li>
           <li>Claimed star milestones, discovered tile collection entries, best combo count, and chest counts.</li>
           <li>Coin balance and booster quantities (Undo, Shuffle, Clear Match, Return Tray, Hint).</li>
           <li>Unlocked and equipped tile styles and background themes.</li>
-          <li>Daily puzzle completion date/count, daily reward streak, and last daily reward claim date.</li>
-          <li>App preferences: music and sound-effect volume sliders, vibration toggle, graphics quality setting, and animations toggle.</li>
+          <li>Daily puzzle completion date and count, daily reward streak, and last daily reward claim date.</li>
+          <li>App preferences: audio volume sliders (music, tile movement, matching, celebration, and fireworks), vibration toggle, graphics quality setting, and animations toggle.</li>
         </ul>
 
-        <h3>B. Data We Do NOT Collect Directly</h3>
+        <h3>B. Data We Do NOT Collect</h3>
         <ul>
-          <li>No account registration, name, email address, phone number, password, or profile data.</li>
-          <li>No contacts, camera, microphone, SMS, call logs, calendar, photos, media, or files.</li>
-          <li>No precise GPS location or background location tracking.</li>
-          <li>No financial, payment card, or billing data (no in-app purchase SDK is included).</li>
-          <li>No developer-side behavioral analytics, session tracking, or custom crash-reporting SDKs.</li>
+          <li>No account registration, login credentials, name, email address, phone number, password, or profile data.</li>
+          <li>No cloud save or cross-device sync data.</li>
+          <li>No contacts, camera, microphone, SMS, call logs, calendar, photos, media, or device files.</li>
+          <li>No precise or approximate location tracking.</li>
+          <li>No financial, payment card, or billing information (no in-app purchase or billing SDK is included).</li>
+          <li>No analytics, behavioral tracking, session recording, or crash-reporting SDK data.</li>
+          <li>No advertising identifiers or advertising profile data.</li>
         </ul>
 
-        <h3>C. Network Request Metadata (When Online)</h3>
+        <h3>C. Standard Network Request Metadata (When Online)</h3>
         <p>
-          When the app loads typography assets over the internet (see Section 4), your device sends standard
-          HTTPS connection information to Google Fonts servers (such as your IP address, device/browser user-agent,
-          and requested font URL). A <code>no-referrer</code> policy is set in the app's HTML entry point.
+          When your device is connected to the internet, the app's HTML entry point (<code>index.html</code>)
+          requests display fonts from Google Fonts (see Section 4). As with any standard HTTPS request, your
+          device transmits basic connection metadata to Google's servers (such as your IP address, device/WebView
+          user-agent, and requested font URL). A <code>no-referrer</code> policy is enabled in
+          <code>index.html</code>. If your device is offline, gameplay continues normally using system fallback fonts.
         </p>
 
-        <h3>D. Android Permissions Audit</h3>
+        <h3>D. Android Permissions (Verified in <code>AndroidManifest.xml</code>)</h3>
         <div class="table-wrap">
           <table>
             <thead>
@@ -363,149 +374,143 @@
             <tbody>
               <tr>
                 <td><code>android.permission.INTERNET</code></td>
-                <td>App manifest &amp; Capacitor plugin</td>
-                <td>Standard HTTPS network access (e.g., loading Google Fonts when online). Gameplay works offline.</td>
-              </tr>
-              <tr>
-                <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
-                <td>Merged by bundled <code>@capacitor-community/admob</code> plugin</td>
-                <td>Allows checking whether a network connection is available.</td>
+                <td>App manifest</td>
+                <td>Standard HTTPS network access used to load Google Fonts when online. Core gameplay works offline without internet access.</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p>
-          No runtime or dangerous Android permissions (such as location, camera, microphone, contacts, SMS, or
-          external storage) are requested by the application.
+          No other permissions are declared in <code>android/app/src/main/AndroidManifest.xml</code>. No advertising
+          identifier permission (<code>AD_ID</code>), no network-state permission, and no runtime or dangerous
+          Android permissions (such as location, camera, microphone, contacts, SMS, phone, or external storage)
+          are declared in the app manifest. Final merged permissions inside the compiled Release APK/AAB remain
+          <strong>NEEDS VERIFICATION</strong> during the Android CI build.
         </p>
       </section>
 
       <section id="how-we-use-information">
         <h2>2. How We Use Information</h2>
         <ul>
-          <li><strong>Local Game Data:</strong> Used solely on your device to save and restore your puzzle progress, unlocked rewards, daily streaks, and audio/visual preferences across app restarts.</li>
-          <li><strong>Integrity &amp; Backup Recovery:</strong> A local integrity check and local backup slot are used to detect accidental data corruption and recover valid saved progress on the same device.</li>
-          <li><strong>Font Delivery (When Online):</strong> Standard HTTPS requests retrieve display fonts (<em>Outfit</em> and <em>Plus Jakarta Sans</em>) so the interface renders as designed. If offline, the app falls back to system fonts without blocking gameplay.</li>
+          <li><strong>Local Game Data:</strong> Used solely on your device to save and restore your puzzle progress, unlocked items, daily streaks, and preferences between sessions.</li>
+          <li><strong>Local Integrity &amp; Backup Recovery:</strong> A local integrity check and backup slot help detect accidental corruption and recover valid saved progress on the same device.</li>
+          <li><strong>Display Fonts (When Online):</strong> HTTPS requests load the <em>Outfit</em> and <em>Plus Jakarta Sans</em> fonts used by the game interface. When offline, system fonts are used automatically without blocking gameplay.</li>
         </ul>
       </section>
 
       <section id="data-storage-and-security">
         <h2>3. Data Storage and Security</h2>
         <ul>
-          <li><strong>On-Device Only Storage:</strong> Saved game data resides in the app's local storage inside its private Android WebView sandbox.</li>
-          <li><strong>Android Backup Disabled:</strong> Cloud backup and device-to-device data extraction are disabled in the app configuration (<code>allowBackup="false"</code>, <code>fullBackupContent="false"</code>, and <code>data_extraction_rules.xml</code>).</li>
-          <li><strong>Encrypted Network Policy:</strong> Cleartext HTTP traffic is disabled globally via Android Network Security Configuration (<code>cleartextTrafficPermitted="false"</code>) and <code>usesCleartextTraffic="false"</code>.</li>
-          <li><strong>WebView Hardening:</strong> File access, content access, geolocation, form-data saving, mixed content, and production WebView debugging are disabled. In-app navigation is restricted to the local app origin, and external links are restricted to HTTPS in the system browser.</li>
-          <li><strong>No Absolute Guarantee:</strong> While reasonable technical safeguards are applied to protect local storage and app integrity, no software or offline device storage can be guaranteed 100% secure against unauthorized access or device-level tampering.</li>
+          <li><strong>On-Device Storage Only:</strong> Saved game data is stored inside the app's private Android WebView sandbox under two internal technical storage keys: <code>tile_grove_save_v1</code> (primary save) and <code>tile_grove_save_v1_bak</code> (local backup copy). These are internal storage key names only and do not represent the public name of the application, which is <strong>SAGAR TILE BLAST</strong>.</li>
+          <li><strong>Android Backup &amp; Transfer Disabled:</strong> Cloud backup and device-to-device data extraction are disabled in the Android configuration (<code>allowBackup="false"</code>, <code>fullBackupContent="false"</code>, and <code>data_extraction_rules.xml</code>).</li>
+          <li><strong>HTTPS-Only Network Policy:</strong> Cleartext HTTP traffic is disabled globally via Android Network Security Configuration (<code>cleartextTrafficPermitted="false"</code> with system certificate authorities only) and <code>usesCleartextTraffic="false"</code>.</li>
+          <li><strong>WebView Security Hardening:</strong> File access, content access, file-URL access, universal file-URL access, geolocation, form-data saving, mixed content, and non-debuggable WebView debugging are disabled in <code>MainActivity.java</code>. In-app WebView navigation is restricted to the local app origin (<code>https://localhost</code> / <code>capacitor://localhost</code>), and external <code>https://</code> links open in the device's system browser.</li>
+          <li><strong>Security Limitations:</strong> While reasonable technical safeguards are used to protect local game storage and app behavior, no device storage or software can be guaranteed completely immune to unauthorized device-level access or tampering.</li>
         </ul>
       </section>
 
       <section id="third-party-services">
         <h2>4. Third-Party Services</h2>
 
-        <h3>A. Services Actually Active When Online</h3>
+        <h3>A. Google Fonts (Active When Online)</h3>
         <ul>
           <li>
             <strong>Google Fonts</strong> (<code>fonts.googleapis.com</code> and <code>fonts.gstatic.com</code>):
-            Used to load the <em>Outfit</em> and <em>Plus Jakarta Sans</em> typefaces declared in <code>index.html</code>.
-            When your device connects to fetch fonts, Google may process technical request metadata such as your IP address
-            and browser/WebView details under Google's privacy terms:
+            Verified in <code>index.html</code> and <code>src/index.css</code> to load the <em>Outfit</em> and
+            <em>Plus Jakarta Sans</em> typefaces. When your device is online and retrieves these fonts, Google
+            may process standard technical request metadata (such as your IP address and WebView/browser details)
+            under Google's Privacy Policy:
             <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
           </li>
         </ul>
 
-        <h3>B. Core Runtime &amp; Plugin Libraries</h3>
+        <h3>B. Core App Runtime &amp; Platform Libraries</h3>
         <ul>
-          <li><strong>Capacitor Core &amp; Android Runtime</strong> (<code>@capacitor/core</code>, <code>@capacitor/android</code>, <code>@capacitor/app</code>): Used locally to host the Android app interface and respond to app lifecycle events (pause, resume, hardware back button). Does not transmit personal data to Naavya Technologies.</li>
-          <li><strong>AndroidX / Google Android System Libraries:</strong> Standard platform support libraries (AppCompat, Core, SplashScreen, WebKit, CoordinatorLayout, Activity, Fragment).</li>
+          <li><strong>Capacitor Runtime</strong> (<code>@capacitor/core</code>, <code>@capacitor/android</code>, <code>@capacitor/app</code>): Hosts the Android WebView application locally and handles lifecycle events (pause, resume, and hardware back button). Does not transmit personal data to Naavya Technologies.</li>
+          <li><strong>AndroidX Platform Libraries:</strong> Standard Android support libraries configured in the project (AppCompat, CoordinatorLayout, Core SplashScreen, Core, Activity, Fragment, WebKit).</li>
         </ul>
 
-        <h3>C. Advertising &amp; Consent SDKs (Not Active for This Release)</h3>
+        <h3>C. Advertising, Consent, Analytics &amp; Payment Services</h3>
         <p>
-          <strong>Advertisements are currently disabled and are not required for this release.</strong>
-          No active advertisements are displayed to players for this release.
+          <strong>SAGAR TILE BLAST Version 1.0 includes:</strong>
         </p>
-        <p>
-          <em>Transparency Note (Based on Source Code Audit):</em> The repository currently includes the
-          <code>@capacitor-community/admob</code> plugin dependency (version <code>8.5.1</code>), which bundles
-          the Google Mobile Ads SDK (<code>play-services-ads</code>) and Google User Messaging Platform
-          (<code>user-messaging-platform</code>), along with an Android manifest placeholder for
-          <code>com.google.android.gms.ads.APPLICATION_ID</code>. Those libraries are <strong>not</strong> intended
-          to serve active ads for this release. Before publishing a final release binary to Google Play, the
-          publisher should verify that advertising initialization is disabled (or remove unused ad dependencies)
-          so the compiled APK/AAB strictly matches the no-ads status described here. If advertisements are ever
-          enabled in a future update, this Privacy Policy and the Google Play Data Safety declaration will be
-          updated in advance to reflect any data processing (such as Advertising ID / <code>AD_ID</code>,
-          approximate IP-based location, ad interactions, and consent management).
-        </p>
-
-        <h3>D. Analytics, Crash Reporting &amp; Payment SDKs</h3>
-        <p>
-          The application contains <strong>no</strong> analytics SDKs (such as Google Analytics, Firebase Analytics,
-          Mixpanel, or Amplitude), <strong>no</strong> third-party crash-reporting SDKs (such as Crashlytics or Sentry),
-          and <strong>no</strong> payment or in-app billing SDKs.
-        </p>
+        <ul>
+          <li><strong>No advertisements</strong> and no advertising SDKs.</li>
+          <li><strong>No advertising consent management SDKs.</strong></li>
+          <li><strong>No analytics or third-party crash-reporting SDKs.</strong></li>
+          <li><strong>No account login, authentication, or cloud save services.</strong></li>
+          <li><strong>No payment or in-app billing SDKs.</strong></li>
+        </ul>
       </section>
 
       <section id="children-privacy">
         <h2>5. Children's Privacy</h2>
         <p>
-          SAGAR TILE BLAST does not require accounts and does not knowingly collect personal information such as
-          names, email addresses, or phone numbers from children or adults. Because game progress stays locally on
-          the device and advertisements are disabled for this release, no personal profile is built by Naavya Technologies.
+          SAGAR TILE BLAST Version 1.0 does not offer accounts, chat, user-generated content sharing, in-app
+          purchases, or advertisements, and Naavya Technologies does not knowingly collect personal information
+          (such as names, email addresses, phone numbers, or location data) from children or adults. Gameplay
+          progress stays strictly on the user's device.
         </p>
         <p>
-          The publisher must confirm the appropriate Target Audience declaration in Google Play Console before
-          submission. If you are a parent or guardian and believe personal information has been provided to us,
-          please contact us at the email address listed in Section 9.
+          The exact <strong>Target Audience</strong> age groups and <strong>Content Rating</strong> declarations
+          in Google Play Console are configured outside this codebase and remain <strong>NEEDS VERIFICATION</strong>
+          by Naavya Technologies before submission. If you are a parent or guardian and believe personal information
+          has been sent to us, please contact us at
+          <a href="mailto:naavyatechnologies@gmail.com">naavyatechnologies@gmail.com</a>.
         </p>
       </section>
 
       <section id="data-retention-and-deletion">
         <h2>6. Data Retention and Deletion</h2>
         <ul>
-          <li><strong>Local Game Data:</strong> Stored on your device until you choose to clear the app's storage or uninstall SAGAR TILE BLAST.</li>
-          <li><strong>How to Delete Your Data:</strong> On Android, open <em>Settings → Apps → SAGAR TILE BLAST → Storage &amp; cache → Clear storage</em>, or uninstall the app. This permanently removes all saved levels, stars, coins, boosters, collections, and settings.</li>
-          <li><strong>Server-Side Data:</strong> Because Naavya Technologies does not collect or store player data on its own servers, there is no remote account or cloud database entry to delete.</li>
-          <li><strong>Google Fonts Request Logs:</strong> Any transient technical logs generated when fetching fonts from Google are governed by Google's retention policies.</li>
+          <li><strong>Local Game Data Retention:</strong> Your saved progress and settings remain on your device until you clear the app's storage or uninstall SAGAR TILE BLAST.</li>
+          <li><strong>How to Delete Your Saved Data:</strong>
+            <ul>
+              <li>On Android, open <em>Settings → Apps → SAGAR TILE BLAST → Storage &amp; cache → Clear storage</em> (or <em>Clear data</em>), or</li>
+              <li>Uninstall <strong>SAGAR TILE BLAST</strong> from your device.</li>
+            </ul>
+            Either action permanently removes both internal local storage records (<code>tile_grove_save_v1</code> and <code>tile_grove_save_v1_bak</code>), including all saved levels, stars, coins, boosters, collections, themes, and preferences.
+          </li>
+          <li><strong>Server-Side Data:</strong> Because Naavya Technologies does not collect or store player data on any server or cloud database, there is no remote account or server-side record to request deletion for.</li>
+          <li><strong>Google Fonts Request Metadata:</strong> Any transient technical logs handled by Google when loading fonts online are governed by Google's retention policies.</li>
         </ul>
       </section>
 
       <section id="user-rights-and-choices">
         <h2>7. User Rights and Choices</h2>
         <ul>
-          <li><strong>Offline Play:</strong> You can play SAGAR TILE BLAST offline without transmitting network requests for fonts.</li>
-          <li><strong>Audio, Vibration &amp; Graphics Controls:</strong> Manage music, sound effects, vibration, graphics quality, and animation effects anytime inside <em>Settings</em>.</li>
-          <li><strong>Data Access &amp; Deletion:</strong> Because gameplay data resides solely on your device, you maintain full control to reset or delete it through Android app settings or by uninstalling the app.</li>
-          <li><strong>Regional Privacy Rights (GDPR / UK GDPR / CCPA / CPRA / India DPDP):</strong> Depending on your jurisdiction, you may have rights to access, correct, delete, restrict, or object to the processing of personal data, or to lodge a complaint with a supervisory authority. Since Naavya Technologies stores no personal data on its own servers, direct inquiries can be sent using the contact email listed in Section 9.</li>
+          <li><strong>Offline Play:</strong> You can play SAGAR TILE BLAST offline without making network requests to load fonts.</li>
+          <li><strong>In-App Settings:</strong> Adjust audio volume sliders, vibration, graphics quality, and animation effects anytime inside <em>Settings</em>.</li>
+          <li><strong>Full Local Control:</strong> You can delete all locally saved gameplay data at any time through Android app settings or by uninstalling the app.</li>
+          <li><strong>Privacy Inquiries &amp; Regional Rights:</strong> Depending on your jurisdiction (for example, GDPR, UK GDPR, CCPA/CPRA, or India's DPDP Act), you may have rights regarding personal data. Because Naavya Technologies does not store personal data on its own servers, please send any privacy questions or requests to <a href="mailto:naavyatechnologies@gmail.com">naavyatechnologies@gmail.com</a>.</li>
         </ul>
       </section>
 
       <section id="changes-to-this-policy">
         <h2>8. Changes to This Privacy Policy</h2>
         <p>
-          Naavya Technologies may update this Privacy Policy from time to time—for example, if application features,
-          third-party dependencies, legal obligations, or Google Play policies change (including if advertisements,
-          analytics, or cloud saves are introduced in a future version).
+          Naavya Technologies may update this Privacy Policy if app features, third-party services, legal
+          requirements, or Google Play policies change in a future release.
         </p>
         <p>
-          When changes are made, the <strong>Last Updated</strong> date at the top of this page will be revised
-          and the updated version will be published at the official Privacy Policy URL prior to releasing the
-          corresponding app update.
+          When changes are made, the <strong>Last Updated</strong> date above will be revised and the updated
+          Privacy Policy will be published at
+          <a href="https://naavyatechnologies-maker.github.io/-sagar-tile-blast-privacy/privacy-policy.html">https://naavyatechnologies-maker.github.io/-sagar-tile-blast-privacy/privacy-policy.html</a>
+          before the corresponding app update is released.
         </p>
       </section>
 
       <section id="contact-information">
         <h2>9. Contact Information</h2>
         <p>
-          For privacy questions, data-protection requests, or support inquiries regarding
-          <strong>SAGAR TILE BLAST</strong> (<code>com.naavyatechnologies.sagartileblast</code>), contact:
+          For privacy questions, feedback, or support inquiries regarding <strong>SAGAR TILE BLAST</strong>
+          (<code>com.naavyatechnologies.sagartileblast</code>), please contact:
         </p>
         <ul>
-          <li><strong>Developer / Publisher:</strong> Naavya Technologies</li>
+          <li><strong>Developer:</strong> Naavya Technologies</li>
           <li><strong>Application Name:</strong> SAGAR TILE BLAST</li>
           <li><strong>Contact Email:</strong> <a href="mailto:naavyatechnologies@gmail.com">naavyatechnologies@gmail.com</a></li>
-          <li><strong>Privacy Policy Repository:</strong> <code>https://github.com/naavyatechnologies-maker/-sagar-tile-blast-privacy</code> <em>(Published)</em></li>
+          <li><strong>Privacy Policy URL:</strong> <a href="https://naavyatechnologies-maker.github.io/-sagar-tile-blast-privacy/privacy-policy.html">https://naavyatechnologies-maker.github.io/-sagar-tile-blast-privacy/privacy-policy.html</a> <em>(live reachability: NEEDS VERIFICATION)</em></li>
         </ul>
       </section>
     </article>
